@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Canteen Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <h2>Campus Canteen</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#variables">Variables</a></li>
+                <li><a href="#functions">Functions</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#triggers">Event Triggers</a></li>
+                <li><a href="#popups">Popup Boxes</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <div>
+            <h1>Welcome to Campus Canteen</h1>
+            <p>Your favourite food, just a click away!</p>
+            <p>Explore JavaScript concepts through an interactive food ordering system.</p>
+            <a href="#menu" class="main-btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- MODULE 1: VARIABLES AND SCOPE -->
+        <section id="variables" class="section">
+            <h2>1. JavaScript Variables and Scope</h2>
+
+            <p>
+                Variables are containers used to store data.
+                JavaScript provides var, let and const.
+                Scope determines where variables can be accessed.
+            </p>
+
+            <div class="concept-card">
+                <h3>Variable Types and Scope</h3>
+
+                <p>Demonstrate var, let, const, global,
+                function, block and lexical scope.</p>
+
+                <button id="scopeBtn">Explore Variable Scope</button>
+                <p id="scopeResult" class="result"></p>
+            </div>
+        </section>
+
+        <!-- MODULE 2: FUNCTIONS -->
+        <section id="functions" class="section">
+            <h2>2. JavaScript Functions</h2>
+
+            <p>
+                Functions are reusable blocks of code
+                designed to perform specific tasks.
+            </p>
+
+            <div class="card-container">
+
+                <div class="concept-card">
+                    <h3>Function Declaration</h3>
+                    <p>Calculate total price.</p>
+                    <button id="declarationBtn">Execute</button>
+                    <p id="declarationResult"></p>
+                </div>
+
+                <div class="concept-card">
+                    <h3>Function Expression</h3>
+                    <p>Calculate GST.</p>
+                    <button id="expressionBtn">Execute</button>
+                    <p id="expressionResult"></p>
+                </div>
+
+                <div class="concept-card">
+                    <h3>Arrow Function</h3>
+                    <p>Calculate discount.</p>
+                    <button id="arrowBtn">Execute</button>
+                    <p id="arrowResult"></p>
+                </div>
+
+                <div class="concept-card">
+                    <h3>Anonymous Function</h3>
+                    <p>Demonstrate callback functions.</p>
+                    <button id="anonymousBtn">Execute</button>
+                    <p id="anonymousResult"></p>
+                </div>
+
+                <div class="concept-card">
+                    <h3>IIFE</h3>
+                    <p>Immediately invoked function.</p>
+                    <button id="iifeBtn">Execute</button>
+                    <p id="iifeResult"></p>
+                </div>
+
+            </div>
+
+            <div class="concept-card">
+                <h3>Functions Based on Parameters and Return Values</h3>
+
+                <button id="parameterBtn">Function With Parameters</button>
+                <button id="noParameterBtn">Function Without Parameters</button>
+                <button id="returnBtn">Function With Return</button>
+                <button id="noReturnBtn">Function Without Return</button>
+
+                <p id="functionExtraResult" class="result"></p>
+            </div>
+        </section>
+
+        <!-- MODULE 3: EVENTS -->
+        <section id="events" class="section">
+            <h2>3. JavaScript Events</h2>
+
+            <p>
+                Events are actions performed by users
+                such as clicking, typing and submitting forms.
+            </p>
+
+            <div class="concept-card" id="mouseCard">
+                <h3>Mouse Events</h3>
+
+                <p>Test click, double-click, mouseover,
+                mouseout, mousedown and mouseup.</p>
+
+                <button id="mouseBtn">Test Mouse Events</button>
+                <p id="mouseResult"></p>
+            </div>
+
+            <div class="concept-card">
+                <h3>Keyboard Events</h3>
+
+                <input type="text" id="keyboardInput"
+                placeholder="Press any key here">
+
+                <p id="keyboardResult"></p>
+            </div>
+
+            <div class="concept-card">
+                <h3>Form Events</h3>
+
+                <form id="testForm">
+
+                    <input type="text" id="testName"
+                    placeholder="Enter your name" required>
+
+                    <input type="number" id="testQuantity"
+                    placeholder="Enter quantity" min="1">
+
+                    <button type="submit">Test Form Events</button>
+
+                </form>
+
+                <p id="formResult"></p>
+            </div>
+        </section>
+
+        <!-- MODULE 4: EVENT TRIGGERS -->
+        <section id="triggers" class="section">
+            <h2>4. JavaScript Event Triggers and Handling</h2>
+
+            <p>
+                Event handling connects JavaScript functions
+                with events. Events can also be triggered programmatically.
+            </p>
+
+            <div class="concept-card">
+
+                <h3>Event Handling Methods</h3>
+
+                <button onclick="inlineMessage()">
+                    Inline Event Handling
+                </button>
+
+                <button id="domBtn">
+                    DOM Event Property
+                </button>
+
+                <button id="listenerBtn">
+                    Add Event Listener
+                </button>
+
+                <button id="removeBtn">
+                    Remove Event Listener
+                </button>
+
+                <p id="triggerResult"></p>
+
+            </div>
+
+            <div class="concept-card">
+
+                <h3>Programmatically Triggering Events</h3>
+
+                <button id="actualCartBtn">
+                    Add Demo Item to Cart
+                </button>
+
+                <button id="autoAddBtn">
+                    Auto Add to Cart
+                </button>
+
+                <button id="dispatchBtn">
+                    Trigger Custom Cart Update
+                </button>
+
+                <button id="customEventBtn">
+                    Generate Custom Event
+                </button>
+
+                <p id="customResult"></p>
+
+            </div>
+        </section>
+
+        <!-- MODULE 5: POPUP BOXES -->
+        <section id="popups" class="section">
+            <h2>5. JavaScript Popup Boxes</h2>
+
+            <p>
+                Popup boxes display messages, ask for confirmation
+                and collect information from users.
+            </p>
+
+            <div class="card-container">
+
+                <div class="concept-card">
+                    <h3>Alert Box</h3>
+                    <button id="alertBtn">Show Alert</button>
+                </div>
+
+                <div class="concept-card">
+                    <h3>Confirm Box</h3>
+                    <button id="confirmBtn">Confirm Order</button>
+                </div>
+
+                <div class="concept-card">
+                    <h3>Prompt Box</h3>
+                    <button id="promptBtn">Enter Customer Name</button>
+                    <p id="promptResult"></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MODULE 6: FOOD MENU -->
+        <section id="menu" class="section">
+            <h2>6. Food Menu and Shopping Cart</h2>
+
+            <p>Select your favourite food items and add them to your cart.</p>
+
+            <div class="card-container food-container">
+
+                <div class="food-card">
+                    <div class="food-emoji">🍚</div>
+                    <h3>Veg Fried Rice</h3>
+                    <p>₹80</p>
+                    <button class="add-btn" data-name="Veg Fried Rice"
+                    data-price="80">Add to Cart</button>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-emoji">🍗</div>
+                    <h3>Chicken Biryani</h3>
+                    <p>₹150</p>
+                    <button class="add-btn" data-name="Chicken Biryani"
+                    data-price="150">Add to Cart</button>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-emoji">🥞</div>
+                    <h3>Masala Dosa</h3>
+                    <p>₹60</p>
+                    <button class="add-btn" data-name="Masala Dosa"
+                    data-price="60">Add to Cart</button>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-emoji">🥪</div>
+                    <h3>Sandwich</h3>
+                    <p>₹50</p>
+                    <button class="add-btn" data-name="Sandwich"
+                    data-price="50">Add to Cart</button>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-emoji">🥤</div>
+                    <h3>Fresh Juice</h3>
+                    <p>₹40</p>
+                    <button class="add-btn" data-name="Fresh Juice"
+                    data-price="40">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <!-- SHOPPING CART -->
+            <div class="cart-box" id="cart">
+
+                <h2>🛒 Your Shopping Cart</h2>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Food Item</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Subtotal</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="cartItems">
+                            <tr>
+                                <td colspan="5">Your cart is empty.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bill">
+                    <p>Subtotal: ₹<span id="subtotal">0.00</span></p>
+                    <p>GST (5%): ₹<span id="gst">0.00</span></p>
+                    <p>Discount (10%): ₹<span id="discount">0.00</span></p>
+
+                    <h3>Final Amount: ₹<span id="finalAmount">0.00</span></h3>
+
+                    <button id="placeOrderBtn">Place Order</button>
+                    <button id="clearCartBtn" class="remove-btn">Clear Cart</button>
+                </div>
+
+                <p id="orderResult" class="result"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Campus Canteen</h3>
+        <p>Learn JavaScript through practical implementation.</p>
+        <p>WT Lab Task - 03 | Interactive JavaScript Web Page</p>
+        <p>© 2026 Campus Canteen. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
