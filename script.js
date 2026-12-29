@@ -1,16 +1,11 @@
-
 const canteenName = "Campus Canteen";
 var foodItem = "Chicken Biryani";
 let foodPrice = 150;
-
 console.log("Canteen Name:", canteenName);
 console.log("Food Item:", foodItem);
 console.log("Food Price:", foodPrice);
-
-// Function scope
 function displayFoodDetails() {
     var quantity = 2;
-
     console.log("Function Scope Quantity:", quantity);
     console.log("Global Variable:", canteenName);
 }
@@ -18,35 +13,35 @@ function demonstrateBlockScope() {
     if (true) {
         let discount = 50;
         const gst = 5;
-
         console.log("Block Discount:", discount);
         console.log("Block GST:", gst);
     }
 }
-
-// Lexical scope
 function outerFunction() {
     let total = 500;
-
     function innerFunction() {
         console.log("Lexical Scope Total:", total);
     }
-
     innerFunction();
 }
-
+var app=document.getElementById('text');
+var typewriter=new Typewriter(app,{
+    loop:true,
+    delay:75
+});
+typewriter
+    .typeString('Welcome to Campus Canteen')
+    .pauseFor(1000)
+    .deleteAll()
+    .start();
 document.getElementById("scopeBtn").addEventListener("click", function () {
-
     console.log("----- VARIABLES AND SCOPE -----");
-
     console.log("var:", foodItem);
     console.log("let:", foodPrice);
     console.log("const:", canteenName);
-
     displayFoodDetails();
     demonstrateBlockScope();
     outerFunction();
-
     document.getElementById("scopeResult").textContent =
         "Check the browser console for all variable and scope outputs.";
 
@@ -54,14 +49,10 @@ document.getElementById("scopeBtn").addEventListener("click", function () {
 function calculateTotal(price, quantity) {
     return price * quantity;
 }
-
 document.getElementById("declarationBtn").addEventListener("click", function () {
-
     let result = calculateTotal(100, 2);
-
     document.getElementById("declarationResult").textContent =
         "Total Price = ₹" + result;
-
     console.log("Function Declaration:", result);
 
 });
