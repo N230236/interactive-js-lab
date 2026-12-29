@@ -1,3 +1,9 @@
+VANTA.WAVES({
+    el: "#home",
+    color: 0x0077ff,
+    waveHeight: 20,
+    waveSpeed: 1
+});
 const canteenName = "Campus Canteen";
 var foodItem = "Chicken Biryani";
 let foodPrice = 150;

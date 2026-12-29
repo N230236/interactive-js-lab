@@ -1,4 +1,6 @@
-/* GENERAL STYLING */
+#background{
+    width:100%;
+}
 * {
     margin: 0;
     padding: 0;
@@ -51,7 +53,7 @@ header {
     align-items: center;
     text-align: center;
     padding: 50px 20px;
-    background: linear-gradient(135deg, #172554, #2563eb);
+    /*background: linear-gradient(135deg, #172554, #2563eb);*/
     color: white;
 }
 .hero h1 {
