@@ -488,3 +488,23 @@ window.addEventListener("scroll", function () {
 });
 displayCart();
 console.log("Campus Canteen Application Ready!");
+particlesJS("menu",{
+    particles:{
+        number:{
+            value:80
+        },
+        color:{
+            value:"#ffffff"
+        },
+        shape:{
+            type:"circle"
+        },
+        size:{
+            value:3
+        },
+        move:{
+            enable:true,
+            speed:2
+        }
+    }
+});
